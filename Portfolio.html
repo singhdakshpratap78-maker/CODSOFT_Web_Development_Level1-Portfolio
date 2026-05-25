@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daksh'Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@300;400;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- ✅ External CSS File (style.css alag file mein hai) -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="nav-logo">MY<span>.</span>Portfolio</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="home">
+    <div class="hero-container">
+
+      <div class="hero-text">
+        <div class="hero-tag">👋 Welcome to my Portfolio</div>
+        <h1 class="hero-name">Daksh<br><span>Pratap</span><br>Singh</h1>
+        <p class="hero-title"> Web Developer </p>
+        <p class="hero-desc">
+          Hi! I am a passionate developer with experience in creating beautiful and functional websites.
+          I love turning ideas into reality through clean code and creative design.
+        </p>
+        <div class="hero-btns">
+          <a href="#contact" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Hire Me</a>
+          <a href="#projects" class="btn btn-outline"><i class="fas fa-eye"></i> My Work</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <div class="hero-img-wrapper">
+          <div class="hero-img-inner">
+            <img src="Photo.jpeg" alt="Daksh Pratap Singh">
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about">
+    <div class="section-header reveal">
+      <div class="section-tag">Get To Know Me</div>
+      <h2 class="section-title">About Me</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-img-wrap reveal">
+        <div class="about-img-box">
+          <img src="Photo.jpeg" alt="About Me">
+        </div>
+        <div class="about-corner tl"></div>
+        <div class="about-corner br"></div>
+        <!-- <div class="exp-badge">
+        <span class="big">3+</span>
+        <span class="small">Years<br>Experience</span>
+      </div> -->
+      </div>
+
+      <div class="about-content reveal">
+        <h3>Daksh Pratap Singh</h3>
+        <span class="role">Web Developer | Future AI Engineer</span>
+
+        <p>
+          Hello! I'm <strong>Daksh Pratap Singh</strong>, a passionate web developer based in Ballia.
+          I specialize in creating modern, responsive websites and web applications.
+        </p>
+        <p>
+          I have project experience working with modern technologies and I am constantly learning
+          new skills to stay updated with the ever-evolving tech world.
+        </p>
+
+        <div class="about-details">
+          <div class="detail-item">
+            <i class="fas fa-user"></i>
+            <span><strong>Name</strong> Daksh Pratap Singh</span>
+          </div>
+          <div class="detail-item">
+            <i class="fas fa-birthday-cake"></i>
+            <span><strong>Date of Birth</strong> 02/01/2006</span>
+          </div>
+          <div class="detail-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span><strong>Location</strong> Ayodhya, India</span>
+          </div>
+          <div class="detail-item">
+            <i class="fas fa-graduation-cap"></i>
+            <span><strong>Degree</strong> Pursuing Btech IT</span>
+          </div>
+        </div>
+
+        <a href="#contact" class="btn btn-primary">
+          <i class="fas fa-envelope"></i> Contact Me
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section id="skills">
+    <div class="section-header reveal">
+      <div class="section-tag">What I Know</div>
+      <h2 class="section-title">My Skills</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="skills-grid">
+
+      <!-- SKILL CATEGORY 1: Frontend -->
+      <div class="skill-category reveal">
+        <div class="skill-cat-icon"><i class="fas fa-code"></i></div>
+        <div class="skill-cat-title">Frontend</div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-info"><span>HTML5</span><span class="pct">90%</span></div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="90"></div>
+          </div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-info"><span>CSS3</span><span class="pct">85%</span></div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="85"></div>
+          </div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-info"><span>JavaScript</span><span class="pct">75%</span></div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="75"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SKILL CATEGORY 2: Backend -->
+      <div class="skill-category reveal">
+        <div class="skill-cat-icon"><i class="fas fa-server"></i></div>
+        <div class="skill-cat-title">Backend</div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-info"><span>Python</span><span class="pct">70%</span></div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="70"></div>
+          </div>
+        </div>
+        
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-info"><span>MySQL</span><span class="pct">65%</span></div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="65"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SKILL CATEGORY 3: Tools -->
+      <div class="skill-category reveal">
+        <div class="skill-cat-icon"><i class="fas fa-tools"></i></div>
+        <div class="skill-cat-title">Tools & Others</div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-info"><span>Git & GitHub</span><span class="pct">80%</span></div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="80"></div>
+          </div>
+        </div>
+        
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-info"><span>VS Code</span><span class="pct">90%</span></div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="90"></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section id="projects">
+    <div class="section-header reveal">
+      <div class="section-tag">My Work</div>
+      <h2 class="section-title">Projects</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- PROJECT 1 -->
+      <div class="project-card reveal">
+        <div class="project-thumb">
+          <span style="z-index:1;">🌐</span>
+        </div>
+        <div class="project-body">
+          <div class="project-tags">
+            <span class="project-tag">HTML</span>
+            <span class="project-tag">CSS</span>
+            
+          </div>
+          <h3 class="project-title">Amazon Clone</h3>
+          <p class="project-desc">
+           Amazon Clone website built using HTML and CSS to showcase my skills and projects.
+          </p>
+          <div class="project-links">
+            <a href="https://github.com/singhdakshpratap78-maker/amazon-cl"  target="_blank" class="project-link live"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 2 -->
+      <div class="project-card reveal">
+        <div class="project-thumb">
+          <span style="z-index:1;">📱</span>
+        </div>
+        <div class="project-body">
+          <div class="project-tags">
+            <span class="project-tag">HTML</span>
+            <span class="project-tag">CSS</span>
+            <span class="project-tag">JS</span>
+          </div>
+          <h3 class="project-title">Tic Tac Toe</h3>
+          <p class="project-desc">
+            A simple and interactive Tic Tac Toe game built using HTML, CSS, and JavaScript.
+          </p>
+          <div class="project-links">
+            <a href="https://github.com/singhdakshpratap78-maker/Tic-Tac-Toe" target="_blank"       class="project-link live"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 3 -->
+      <div class="project-card reveal">
+        <div class="project-thumb">
+          <span style="z-index:1;">🛒</span>
+        </div>
+        <div class="project-body">
+          <div class="project-tags">
+            <span class="project-tag">Html</span>
+            <span class="project-tag">CSS</span>
+            <span class="project-tag">JS</span>
+          </div>
+          <h3 class="project-title">Smart TO-Do List</h3>
+          <p class="project-desc">
+            Smart To-Do List is a simple and responsive task management developed using HTML, CSS, and JavaScript & allows users to add, complete, and delete tasks easily
+          </p>
+          <div class="project-links">
+            <a href="https://github.com/singhdakshpratap78-maker/Smart-To-Do-List" target="_blank" class="project-link live"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact">
+    <div class="section-header reveal">
+      <div class="section-tag">Get In Touch</div>
+      <h2 class="section-title">Contact Me</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="contact-wrapper">
+      <div class="contact-info reveal">
+        <h3>Let's Talk!</h3>
+        <p>
+          Feel free to reach out for collaborations, freelance work, or just a friendly chat.
+          I'll try my best to get back to you!
+        </p>
+
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+          <div class="contact-text">
+            <strong>Email</strong>
+            <a href="mailto:singhdakshpratap78@gmail.com">singhdakshpratap78@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-phone"></i></div>
+          <div class="contact-text">
+            <strong>Phone</strong>
+            <a href="tel:9118932608">9118932608</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div class="contact-text">
+            <strong>Location</strong>
+            <span>Ayodhya, Uttar Pradesh, India</span>
+          </div>
+        </div>
+
+        <div class="social-links">
+          <a href="https://github.com/singhdakshpratap78-maker" target="_blank"  class="social-btn" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/daksh-pratap-singh-1939a6328/" target="_blank" class="social-btn" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <!-- <a href="#" class="social-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-btn" title="Twitter"><i class="fab fa-twitter"></i></a> -->
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <form class="contact-form reveal" id="contactForm" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label>Your Email</label>
+            <input type="email" placeholder="john@example.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Subject</label>
+          <input type="text" placeholder="What's this about?" />
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea placeholder="Write your message here..." required></textarea>
+        </div>
+        <div class="form-status" id="formStatus"></div>
+        <button type="submit" class="btn btn-primary" style="align-self:flex-start">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-left">MY<span>.</span>Portfolio</div>
+    <div class="footer-center">
+      © 2025 <a href="#">Daksh Pratap Singh</a> — All Rights Reserved
+    </div>
+    <div class="footer-right">
+      <a href="https://github.com/singhdakshpratap78-maker" target="_blank"     class="social-btn"><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/daksh-pratap-singh-1939a6328/" target="_blank"
+      class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
